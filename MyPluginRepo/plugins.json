@@ -1,0 +1,13 @@
+[
+  {
+    "internalName": "example-1.0-SNAPSHOT",
+    "hash": "93B2634864C70E3EFE323C803B72B57BC8E8118869B5A43D4248D396C4086ECC",
+    "size": 4014,
+    "plugins": [
+      "com.qassist.QassistPlugin"
+    ],
+    "displayName": "Qassist",
+    "provider": "jars",
+    "description": "Quest Assistant"
+  }
+]
